@@ -1,0 +1,15 @@
+{
+  "name": "smart-api-dependency-impact-analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Enterprise platform for analyzing Node.js and Express API dependency impact.",
+  "scripts": {
+    "install:all": "npm install --prefix client && npm install --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "dev:server": "npm run dev --prefix server"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}

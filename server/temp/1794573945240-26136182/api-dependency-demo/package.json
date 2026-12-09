@@ -1,0 +1,1 @@
+{"name":"api-dependency-demo","version":"1.0.0","type":"module","scripts":{"start":"node app.js"},"dependencies":{"express":"^4.21.2"}}
