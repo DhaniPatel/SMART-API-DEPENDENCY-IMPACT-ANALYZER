@@ -13,8 +13,7 @@ app.use(express.json());
 
 // MongoDB connection
 let db;
-const client = new MongoClient('mongodb+srv://23dit046_db_user:qj67BYUz6U1eHFlg@cluster0.zva6mnk.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0');
-
+const client = new MongoClient(process.env.MONGODB_URI);
 async function connectDB() {
   try {
     await client.connect();
